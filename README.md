@@ -1,6 +1,6 @@
 # DevTrack — Issue and Bug Tracker
 
-A full-stack starter project using React + TypeScript, Node.js + Express, and PostgreSQL.
+A full-stack issue and bug tracking application using React + TypeScript, Node.js + Express, and PostgreSQL.
 
 ![DevTrack dashboard](screenshots/dashboard.png)
 
